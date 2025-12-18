@@ -1,6 +1,6 @@
 # Analiza_Wielowymiarowa
 ## Cel projektu
-## #Technologie
+## Technologie
 ## Funkcje
 ## Wynki
 
